@@ -1,7 +1,7 @@
 ## Hi, I'm Bikram 
 
 Senior .NET Engineer based in Los Angeles, CA.  
-6+ years building enterprise systems on AWS.
+6+ years architecting and delivering enterprise systems on AWS.
 
 ### Currently building
 **EnrollMate** — an agentic AI system that autonomously 
@@ -15,10 +15,17 @@ Semantic Kernel, and AWS Bedrock.
 ![PostgreSQL](https://img.shields.io/badge/DB-PostgreSQL-blue)
 
 ###  What I build
-- Enterprise backend systems and microservices
-- Event-driven async pipelines (SQS → Lambda → SES)
-- JWT/RBAC authentication for multi-role applications
-- Agentic AI workflows with tool calling and orchestration
+- Distributed backend systems and microservices (.NET Core, Web API)
+- Event-driven async pipelines (SQS → Lambda → SES/SNS)
+- JWT/RBAC authentication and authorisation for enterprise portals
+- Agentic AI workflows with tool calling and LLM orchestration
+- RESTful APIs with Clean Architecture and SOLID principles
+- Cloud-native AWS deployments (EC2, RDS, CloudFront, Secrets Manager)
+- PostgreSQL and SQL Server — query optimisation and data migrations
+- CI/CD pipelines and Docker containerisation
+- 
+### Domain experience
+Enterprise · Education · Healthcare · Financial Services
 
 ### Connect
 [LinkedIn](https://www.linkedin.com/in/bikram-rumba-205361253/) · 
