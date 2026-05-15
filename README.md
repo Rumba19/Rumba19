@@ -21,5 +21,5 @@ Semantic Kernel, and AWS Bedrock.
 - Agentic AI workflows with tool calling and orchestration
 
 ### Connect
-[LinkedIn](https://linkedin.com/in/bikramrumba) · 
+[LinkedIn](https://www.linkedin.com/in/bikram-rumba-205361253/) · 
 Los Angeles, CA
