@@ -23,7 +23,7 @@ Semantic Kernel, and AWS Bedrock.
 - Cloud-native AWS deployments (EC2, RDS, CloudFront, Secrets Manager)
 - PostgreSQL and SQL Server — query optimisation and data migrations
 - CI/CD pipelines and Docker containerisation
-- 
+
 ### Domain experience
 Enterprise · Education · Healthcare · Financial Services
 
